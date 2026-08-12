@@ -1,0 +1,18 @@
+# Node dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# Native builds & APKs
+*.apk
+*.aab
+*.eas-build-local/
+
+# OS & Environment
+.DS_Store
+Thumbs.db
+.env
+.env.local

@@ -23,6 +23,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "0b5da2f6-ea68-4375-990c-0815db550f4a"
+      }
+    },
+    "owner": "calliduz"
   }
 }
